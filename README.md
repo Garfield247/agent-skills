@@ -25,6 +25,7 @@
 | `systematic-debugging` | 🔍 排障与根因剖析 | 排障五步法、根因机理深度剖析 (RCA)、完成前铁证门禁、杜绝盲改与静默兜底、高价值避坑档案 | [查看仓库](https://github.com/Garfield247/agent-skill-systematic-debugging) |
 | `git-workflow-mastery` | 🌿 Git 工作流治理 | 完成即提交、Conventional Commits 中文原子提交、分支治理、变基冲突化解与 .gitignore 分类治理 | [查看仓库](https://github.com/Garfield247/agent-skill-git-workflow) |
 | `project-documentation` | 📚 文档与知识资产 | 目录自适应探测、00 号标准约束、Diátaxis 四象限架构、MADR 决策记录与 Mermaid 防崩规范 | [查看仓库](https://github.com/Garfield247/agent-skill-project-documentation) |
+| `tmux-cockpit` | 🎛️ Tmux 赛博战斗舱协同 | 宿主感知、三联屏战斗舱拓扑治理、左上观测台外置投射、工兵舱生命周期回收与纯 Python All-in-One CLI (cockpit.py) 调度 | [查看仓库](https://github.com/Garfield247/agent-skill-tmux-cockpit) |
 
 ---
 
@@ -51,6 +52,7 @@
 | `mysql-mastery` | 🐬 关系型数据库 | InnoDB 建表规约 (强制 utf8mb4/NOT NULL/无符号自增主键)、最左前缀覆盖索引、EXPLAIN 调优、间隙锁死锁防范、深分页延迟关联与大表无锁 DDL | [查看仓库](https://github.com/Garfield247/agent-skill-mysql-mastery) |
 | `redis-mastery` | ⚡ 高并发缓存协调 | Key 冒号命名与强 TTL 约束、BigKey/HotKey 治理与禁用清单 (禁 KEYS/FLUSHALL)、缓存三灾难终结方案、双写一致性、原子 Lua 分布式锁 | [查看仓库](https://github.com/Garfield247/agent-skill-redis-mastery) |
 | `rabbitmq-mastery` | 🐇 消息中间件解耦 | Connection 单例复用与 Channel 隔离、零丢失闭环 (Confirm + 3层持久化 + 手动 Ack)、QoS 背压限流、死信 DLX 与消费幂等防重 | [查看仓库](https://github.com/Garfield247/agent-skill-rabbitmq-mastery) |
+| `docker-mastery` | 🐳 容器化与安全编排 | 多阶段构建极致瘦身、基础镜像选型、Layer 缓存优化、Non-root 权限红线、PID 1 信号转发与优雅停机 | [查看仓库](https://github.com/Garfield247/agent-skill-docker-mastery) |
 
 ---
 
