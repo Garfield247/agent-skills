@@ -4,6 +4,15 @@
 
 ---
 
+## ⚡ 核心理论与架构优化手册 (Architecture & Guidelines)
+
+整套 Agent Skills 规范体系的底层工程哲学、上下文治理及能效实践全面依托 **[Agent Optima](https://github.com/Garfield247/agent-optima)** 白皮书：
+
+> 📘 **[Garfield247/agent-optima](https://github.com/Garfield247/agent-optima)** — **AI Agent 架构优化与多生态生产工程手册**  
+> 专为终结大语言模型在生产工程中的三大痼疾而生：**长会话上下文腐化 (Context Rot)**、**思维混乱与幻觉代码 (Hallucination)**、**Token 级数爆炸与账单失控 (Token Inefficiency)**。涵盖渐进式披露、确定性重锚三部曲、四维压缩与海量脏数据子代理隔离架构。强烈建议搭配本技能库深入研读！
+
+---
+
 ## 🌟 技能全景索引 (Categorized Skills Registry)
 
 ### 🛠️ 1. 技能元治理 (Meta Governance)
