@@ -217,6 +217,50 @@
         "tooling",
         "workflow"
       ]
+    },
+    {
+      "name": "frontend-vanilla",
+      "description": "HTML5/CSS3/Vanilla JavaScript 现代前端静态页面工程规范技能。涵盖语义化 HTML5 结构规范、CSS 设计系统（Design Tokens/HSL/微动效）、ES6+ 模块化编程（早返回/handle* 命名/防御性 DOM）、SEO 三件套、WCAG AA 无障碍基线、性能优化铁律（WebP/IntersectionObserver/CLS 防抖）与调试排障武器库。",
+      "repo": "https://github.com/Garfield247/agent-skill-frontend-vanilla",
+      "version": "1.0.0",
+      "categories": [
+        "frontend",
+        "html",
+        "css",
+        "javascript",
+        "vanilla",
+        "seo",
+        "accessibility"
+      ]
+    },
+    {
+      "name": "react-nextjs",
+      "description": "React 18 + Next.js 15 (App Router) + Vite 现代前端工程规范技能。涵盖 Server Component 优先架构、TypeScript 类型安全铁律（禁 any）、React Hooks 最佳实践、状态管理选型矩阵（Zustand/TanStack Query/RHF）、性能优化（Code Splitting/next/image/memo 原则）与 Hydration 排障武器库。",
+      "repo": "https://github.com/Garfield247/agent-skill-react-nextjs",
+      "version": "1.0.0",
+      "categories": [
+        "frontend",
+        "react",
+        "nextjs",
+        "typescript",
+        "vite",
+        "app-router"
+      ]
+    },
+    {
+      "name": "vue3",
+      "description": "Vue 3 Composition API + Nuxt 3 + Pinia 现代前端工程规范技能。涵盖 script setup 强制规范（禁 Options API）、Composable 封装铁律（use* 前缀/副作用清理）、TypeScript 类型安全（禁 any）、Pinia Setup Store 标准（storeToRefs 响应性）、响应式陷阱防范（toRefs/reactive 整体替换禁止）、Nuxt 3 性能优化（LazyXxx/useFetch/Nitro）与排障武器库。",
+      "repo": "https://github.com/Garfield247/agent-skill-vue3",
+      "version": "1.0.0",
+      "categories": [
+        "frontend",
+        "vue",
+        "vue3",
+        "nuxt",
+        "pinia",
+        "typescript",
+        "composition-api"
+      ]
     }
   ]
 }
