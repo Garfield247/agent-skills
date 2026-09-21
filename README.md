@@ -44,7 +44,18 @@
 
 ---
 
-### 🗄️ 4. 基础设施与中间件存储架构 (Infrastructure & Middlewares)
+### 🌐 4. 前端与 Web 工程 (Frontend & Web Engineering)
+*现代前端工程化规范，覆盖无框架静态页、现代 React/Next.js 全栈与 Vue 3/Nuxt 3 响应式生态。*
+
+| 技能标识 (Skill Name) | 技术栈 / 领域 | 核心职责与规范重点 | GitHub 源码仓库 |
+| :--- | :--- | :--- | :--- |
+| `frontend-vanilla` | 🎨 原生 HTML/CSS/JS | 语义化 HTML5、CSS Tokens/HSL 调色板、ES6+ 模块化、SEO 最佳实践与 WCAG AA 无障碍 | [查看仓库](https://github.com/Garfield247/agent-skill-frontend-vanilla) |
+| `react-nextjs` | ⚛️ React 18 / Next.js 15 | App Router Server/Client Component 分层、TypeScript 严格类型、React Hooks 规范与 Hydration 排障 | [查看仓库](https://github.com/Garfield247/agent-skill-react-nextjs) |
+| `vue3` | 🟢 Vue 3 / Nuxt 3 / Pinia | script setup 强制规范、Composable 封装铁律、Pinia Setup Store、响应式陷阱防范与 Nuxt 3 优化 | [查看仓库](https://github.com/Garfield247/agent-skill-vue3) |
+
+---
+
+### 🗄️ 5. 基础设施与中间件存储架构 (Infrastructure & Middlewares)
 *关系型数据库、高性能分布式内存缓存与可靠消息事件驱动基石。*
 
 | 技能标识 (Skill Name) | 中间件领域 | 核心职责与规范重点 | GitHub 源码仓库 |
