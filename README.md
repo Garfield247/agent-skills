@@ -32,6 +32,7 @@
 | `codebase-reconnaissance` | 🧭 代码勘测与逆向 | 宏观摸骨五步法、五级代码检索武器库 (fd/rg/ast-grep/LSP/Repo-Map/Git 考古) 与 ARCH_RECON 全景卡片沉淀 | [查看仓库](https://github.com/Garfield247/agent-skill-codebase-reconnaissance) |
 | `technical-design` | 📐 方案设计与 TDD | 方案先行与审阅确认、苏格拉底式需求收敛、微任务自动化检验命令与完成前铁证门禁 | [查看仓库](https://github.com/Garfield247/agent-skill-technical-design) |
 | `systematic-debugging` | 🔍 排障与根因剖析 | 排障五步法、根因机理深度剖析 (RCA)、完成前铁证门禁、杜绝盲改与静默兜底、高价值避坑档案 | [查看仓库](https://github.com/Garfield247/agent-skill-systematic-debugging) |
+| `code-review` | 🔎 代码审查与质量体检 | 关联调用链强制穿透 (不止看 Diff)、无实证不报告 (No Case No Finding)、负载锚定六维排序、四段式报告与显性技术债台账收割 | [查看仓库](https://github.com/Garfield247/agent-skill-code-review) |
 | `git-workflow-mastery` | 🌿 Git 工作流治理 | 完成即提交、Conventional Commits 中文原子提交、分支治理、变基冲突化解与 .gitignore 分类治理 | [查看仓库](https://github.com/Garfield247/agent-skill-git-workflow) |
 | `project-documentation` | 📚 文档与知识资产 | 目录自适应探测、00 号标准约束、Diátaxis 四象限架构、MADR 决策记录与 Mermaid 防崩规范 | [查看仓库](https://github.com/Garfield247/agent-skill-project-documentation) |
 | `tmux-cockpit` | 🎛️ Tmux 赛博战斗舱协同 | 宿主感知、三联屏战斗舱拓扑治理、左上观测台外置投射、工兵舱生命周期回收与纯 Python All-in-One CLI (cockpit.py) 调度 | [查看仓库](https://github.com/Garfield247/agent-skill-tmux-cockpit) |

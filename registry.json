@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-09-18",
+  "updated_at": "2026-12-11",
   "skills": [
     {
       "name": "skill-manager",
@@ -48,6 +48,18 @@
         "troubleshooting",
         "root-cause-analysis",
         "post-mortems"
+      ]
+    },
+    {
+      "name": "code-review",
+      "description": "生产级代码变更审查 (Diff/PR Review)、全仓质量体检 (Repo Audit) 与技术债台账盘点 (Debt Ledger) 工程规范技能。涵盖关联调用链强制穿透 (不止看 Diff)、无实证不报告铁律 (No Case No Finding)、负载锚定与六维优先级排序、跨组连续编号四段式中文报告及显性技术债可审计台账收割规范。",
+      "repo": "https://github.com/Garfield247/agent-skill-code-review",
+      "version": "1.0.0",
+      "categories": [
+        "code-review",
+        "quality-audit",
+        "tech-debt",
+        "pr-review"
       ]
     },
     {
