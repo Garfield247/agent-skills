@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-30",
   "skills": [
     {
       "name": "skill-manager",
@@ -272,6 +272,20 @@
         "pinia",
         "typescript",
         "composition-api"
+      ]
+    },
+    {
+      "name": "ui-layout",
+      "description": "中后台与高密度工作台 UI 排版铁律。涉及 React/Vue/HTML 弹窗、表格、筛选栏、列表面板、消息流容器或表单布局时自动激活，治理弹窗定高与唯一滚动域、列宽配比、信息密度、容器语义边界与控件一致性。",
+      "repo": "https://github.com/Garfield247/agent-skill-ui-layout",
+      "version": "1.0.0",
+      "categories": [
+        "frontend",
+        "ui-layout",
+        "dashboard",
+        "modal",
+        "table",
+        "ux"
       ]
     }
   ]

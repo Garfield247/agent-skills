@@ -62,6 +62,7 @@
 | `frontend-vanilla` | 🎨 原生 HTML/CSS/JS | 语义化 HTML5、CSS Tokens/HSL 调色板、ES6+ 模块化、SEO 最佳实践与 WCAG AA 无障碍 | [查看仓库](https://github.com/Garfield247/agent-skill-frontend-vanilla) |
 | `react-nextjs` | ⚛️ React 18 / Next.js 15 | App Router Server/Client Component 分层、TypeScript 严格类型、React Hooks 规范与 Hydration 排障 | [查看仓库](https://github.com/Garfield247/agent-skill-react-nextjs) |
 | `vue3` | 🟢 Vue 3 / Nuxt 3 / Pinia | script setup 强制规范、Composable 封装铁律、Pinia Setup Store、响应式陷阱防范与 Nuxt 3 优化 | [查看仓库](https://github.com/Garfield247/agent-skill-vue3) |
+| `ui-layout` | 📐 中后台与工作台 UI 排版 | 弹窗定高与唯一滚动域、筛选栏与表格列宽配比、信息密度与首屏锁定、容器气泡禁令、统一矢量图标控件与文案去噪 | [查看仓库](https://github.com/Garfield247/agent-skill-ui-layout) |
 
 ---
 
