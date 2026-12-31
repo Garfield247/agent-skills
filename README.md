@@ -82,5 +82,6 @@
 
 本索引库下的所有技能，均严格遵循 Antigravity IDE、Claude Desktop、Cursor Rules 与 Multi-Agent 标准协议：
 1. **双重兼容结构**：每个技能均包含根目录权威 `SKILL.md`（带标准 YAML frontmatter）与 `skills/<skill_name>/SKILL.md` 双重兼容结构；
-2. **脱敏合规审查**：代码与文档保持标准技术术语，严禁泄露内部敏感信息；
-3. **开源授权**：全库统一采用宽松友好的 MIT License。
+2. **配套硬门禁自包含**：`go-zero-development`、`golang-base`、`ui-layout` 已在各自 `scripts/` 目录自带对应的纯 Python 零依赖 `PreToolUse` / `PreInvocation` 门禁脚本（详见各仓 `README.md`）；如需一站式全局规则、全量 `hooks.json` 与工作区技术栈自动路由，请直接使用 [Garfield247/gemini-config](https://github.com/Garfield247/gemini-config)；
+3. **脱敏合规审查**：代码与文档保持标准技术术语，严禁泄露内部敏感信息；
+4. **开源授权**：全库统一采用宽松友好的 MIT License。
